@@ -1,0 +1,25 @@
+﻿<Window x:Class="zd1_KachalinSemen_3.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:zd1_KachalinSemen_3"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="450" Width="800">
+    <Grid>
+        <ListBox x:Name="listbox1" HorizontalAlignment="Left" Height="184" Margin="20,41,0,0" VerticalAlignment="Top" Width="315" SelectionChanged="listbox1_SelectionChanged"/>
+        <Label Content="Песни" HorizontalAlignment="Left" Margin="151,10,0,0" VerticalAlignment="Top"/>
+        <Label Content="Автор" HorizontalAlignment="Left" Margin="25,235,0,0" VerticalAlignment="Top"/>
+        <Label Content="Название" HorizontalAlignment="Left" Margin="25,271,0,0" VerticalAlignment="Top"/>
+        <Button Content="Добавить" HorizontalAlignment="Left" Margin="25,309,0,0" VerticalAlignment="Top" Width="310" Height="23" Click="Button_Click"/>
+        <TextBox x:Name="textAutor" HorizontalAlignment="Left" Height="23" Margin="113,239,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="220"/>
+        <TextBox x:Name="textTitle" HorizontalAlignment="Left" Height="23" Margin="113,271,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="220"/>
+        <Label x:Name="musicname" Content="Music Name" HorizontalAlignment="Left" Margin="510,149,0,0" VerticalAlignment="Top" Width="193" IsHitTestVisible="False"/>
+        <Button Content="Удалить" HorizontalAlignment="Left" Margin="25,337,0,0" VerticalAlignment="Top" Width="310" Height="23" Click="DeleteButton_Click"/>
+        <Button Content="&lt;&lt;&lt;" HorizontalAlignment="Left" Margin="490,228,0,0" VerticalAlignment="Top" Width="60" Height="33" Click="Button_Click_1"/>
+        <Button Content="&gt;&gt;&gt;" HorizontalAlignment="Left" Margin="555,228,0,0" VerticalAlignment="Top" Width="60" Height="33" Click="Button_Click_2"/>
+        <Button Content="First" HorizontalAlignment="Left" Margin="425,228,0,0" VerticalAlignment="Top" Width="60" Height="33" Click="Button_Click_3"/>
+        <Button Content="END" HorizontalAlignment="Left" Margin="620,228,0,0" VerticalAlignment="Top" Width="60" Height="33" Click="Button_Click_4"/>
+        <Button Content="Очистить" HorizontalAlignment="Left" Margin="25,365,0,0" VerticalAlignment="Top" Width="310" Height="23" Click="ClearButton_Click"/>
+    </Grid>
+</Window>

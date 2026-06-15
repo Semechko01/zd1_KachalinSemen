@@ -1,0 +1,16 @@
+C:\Users\305-7\Desktop\kachalinsemen_Pr-23\zd1_KachalinSemen\bin\Debug\net5.0\zd1_KachalinSemen.exe
+C:\Users\305-7\Desktop\kachalinsemen_Pr-23\zd1_KachalinSemen\bin\Debug\net5.0\zd1_KachalinSemen.deps.json
+C:\Users\305-7\Desktop\kachalinsemen_Pr-23\zd1_KachalinSemen\bin\Debug\net5.0\zd1_KachalinSemen.runtimeconfig.json
+C:\Users\305-7\Desktop\kachalinsemen_Pr-23\zd1_KachalinSemen\bin\Debug\net5.0\zd1_KachalinSemen.runtimeconfig.dev.json
+C:\Users\305-7\Desktop\kachalinsemen_Pr-23\zd1_KachalinSemen\bin\Debug\net5.0\zd1_KachalinSemen.dll
+C:\Users\305-7\Desktop\kachalinsemen_Pr-23\zd1_KachalinSemen\bin\Debug\net5.0\ref\zd1_KachalinSemen.dll
+C:\Users\305-7\Desktop\kachalinsemen_Pr-23\zd1_KachalinSemen\bin\Debug\net5.0\zd1_KachalinSemen.pdb
+C:\Users\305-7\Desktop\kachalinsemen_Pr-23\zd1_KachalinSemen\obj\Debug\net5.0\zd1_KachalinSemen.csproj.AssemblyReference.cache
+C:\Users\305-7\Desktop\kachalinsemen_Pr-23\zd1_KachalinSemen\obj\Debug\net5.0\zd1_KachalinSemen.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\305-7\Desktop\kachalinsemen_Pr-23\zd1_KachalinSemen\obj\Debug\net5.0\zd1_KachalinSemen.AssemblyInfoInputs.cache
+C:\Users\305-7\Desktop\kachalinsemen_Pr-23\zd1_KachalinSemen\obj\Debug\net5.0\zd1_KachalinSemen.AssemblyInfo.cs
+C:\Users\305-7\Desktop\kachalinsemen_Pr-23\zd1_KachalinSemen\obj\Debug\net5.0\zd1_KachalinSemen.csproj.CoreCompileInputs.cache
+C:\Users\305-7\Desktop\kachalinsemen_Pr-23\zd1_KachalinSemen\obj\Debug\net5.0\zd1_KachalinSemen.dll
+C:\Users\305-7\Desktop\kachalinsemen_Pr-23\zd1_KachalinSemen\obj\Debug\net5.0\ref\zd1_KachalinSemen.dll
+C:\Users\305-7\Desktop\kachalinsemen_Pr-23\zd1_KachalinSemen\obj\Debug\net5.0\zd1_KachalinSemen.pdb
+C:\Users\305-7\Desktop\kachalinsemen_Pr-23\zd1_KachalinSemen\obj\Debug\net5.0\zd1_KachalinSemen.genruntimeconfig.cache
